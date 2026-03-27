@@ -1,0 +1,10 @@
+{
+  "source": "INSAT-3D",
+  "type": "Infrared",
+  "region": "India/Asia",
+  "projection": "L1C Mercator",
+  "note": "Sample scenes for rasterisation testing",
+  "images": [
+    "insat_scene_1.png"
+  ]
+}
